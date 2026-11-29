@@ -1,0 +1,16 @@
+{
+  "ticker": "PARAS",
+  "company_name": "Paras Defence & Space Technologies Ltd",
+  "as_of": "2026-11-29",
+  "currency": "INR",
+  "latest_close": 1302.6,
+  "latest_open": 1242.0,
+  "latest_high": 1328.0,
+  "latest_low": 1242.0,
+  "volume": 1329158,
+  "fifty_two_week_high": 1585.0,
+  "fifty_two_week_low": 580.5,
+  "market_cap": 105488809984,
+  "pe_ratio": 96.46279,
+  "source": "yfinance:PARAS.NS"
+}

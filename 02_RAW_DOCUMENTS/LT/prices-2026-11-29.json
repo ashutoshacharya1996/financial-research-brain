@@ -1,0 +1,16 @@
+{
+  "ticker": "LT",
+  "company_name": "Larsen & Toubro Ltd",
+  "as_of": "2026-11-29",
+  "currency": "INR",
+  "latest_close": 4108.5,
+  "latest_open": 4137.3,
+  "latest_high": 4153.7,
+  "latest_low": 4105.0,
+  "volume": 998067,
+  "fifty_two_week_high": 4440.0,
+  "fifty_two_week_low": 3288.1,
+  "market_cap": 5652832845824,
+  "pe_ratio": 31.647665,
+  "source": "yfinance:LT.NS"
+}

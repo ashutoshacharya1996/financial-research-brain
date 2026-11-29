@@ -1,0 +1,16 @@
+{
+  "ticker": "JNKINDIA",
+  "company_name": "JNK India Ltd",
+  "as_of": "2026-11-29",
+  "currency": "INR",
+  "latest_close": 348.45,
+  "latest_open": 344.95,
+  "latest_high": 351.75,
+  "latest_low": 342.55,
+  "volume": 47445,
+  "fifty_two_week_high": 558.0,
+  "fifty_two_week_low": 200.92,
+  "market_cap": 19460771840,
+  "pe_ratio": 25.423975,
+  "source": "yfinance:JNKINDIA.NS"
+}

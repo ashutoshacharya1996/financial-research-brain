@@ -159,3 +159,9 @@ https://www.nseindia.com/companies-listing/corporate-filings-financial-results (
 | 2026-09-28 | NSE | Exchange Filing | Bagging/Receiving of orders/contracts | https://nsearchives.nseindia.in/corporate/PARAS_28092026132508_Intimation_DRDO_Order_CC_signed.pdf |  |  | metadata_only |
 | 2026-09-24 | NSE | Exchange Filing | Analysts/Institutional Investor Meet/Con. Call Updates | https://nsearchives.nseindia.in/corporate/PARAS_24092026121421_InvestormeetNuvamaCC.pdf |  |  | metadata_only |
 | 2026-09-19 | NSE | Exchange Filing | Trading Window | https://nsearchives.nseindia.in/corporate/PARAS_19092026172049_Intimation_for_Closure_of_Trading_Window_30092026.pdf |  |  | metadata_only |
+
+## Evidence collected 2026-11-29
+
+| Date | Source | Type | Title | Source URL | Local Path | Hash | Collection Status |
+|---|---|---|---|---|---|---|---|
+| 2026-11-24 | NSE | Exchange Filing | Analysts/Institutional Investor Meet/Con. Call Updates | https://nsearchives.nseindia.in/corporate/PARAS_24112026174507_Investormeet27112026.pdf | 02_RAW_DOCUMENTS/PARAS/raw/2026-11-29/Analysts-Institutional-Investor-Meet-Con.-Call-Updates-0b083bf3fe.pdf | 0b083bf3fe9b | downloaded |
