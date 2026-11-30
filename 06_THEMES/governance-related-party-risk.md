@@ -44,7 +44,7 @@ None. This is a risk overlay, not an opportunity source.
 
 ## Research Queue Appearances
 
-0 (new)
+5 — 2026-11-30: PARAS #2, BEL #3, HAL #4, GABRIEL #5, JNKINDIA #6 (as risk overlay; applied as handoff blocker check)
 
 ## Potential Losers
 

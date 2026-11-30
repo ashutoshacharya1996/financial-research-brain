@@ -45,11 +45,11 @@ Companies mentioning this theme this week:
 
 ## Linked Opportunities
 
-None yet — eligible for screener this run (confidence now ≥ 5.0 with confirmed ADNOC filing).
+None. 2026-11-30: met corroboration 3 but not promoted to an Opportunity Record — LT-dominated; JNKINDIA export promoter-sourced; BEL export unquantified. Revisit when a second non-LT company shows third-party export orders.
 
 ## Research Queue Appearances
 
-0 — first two weeks of tracking; JNKINDIA eligible for queue entry this run
+2 — 2026-11-30: LT #1, JNKINDIA #6 (re-test)
 
 ## Potential Losers
 
