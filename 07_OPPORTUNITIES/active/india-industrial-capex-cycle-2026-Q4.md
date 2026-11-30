@@ -5,10 +5,10 @@
 - **opportunity_id:** india-industrial-capex-cycle-2026-Q4
 - **theme_name:** India Industrial Capex Cycle
 - **theme_status:** Developing
-- **confidence_score:** 7.5
+- **confidence_score:** 6.9 (was 7.5)
 - **trend_direction:** Stable
 - **date_identified:** 2026-06-20
-- **last_validated:** 2026-06-22
+- **last_validated:** 2026-11-30
 - **status:** Active
 
 ---
@@ -79,3 +79,48 @@
 Not required at 7.5/10. Key counter-evidence documented in Risks above and in the linked theme record (`06_THEMES/india-industrial-capex-cycle.md`).
 
 **Most material counter-signal this run:** LT Q4 FY26 PAT -3% YoY + EBITDA margin 10.4% — the largest EPC company in the universe is experiencing margin compression despite record order inflows; order quality (profit-generating) is not tracking order quantity. Watch FY27 Q1 for whether this is a one-quarter anomaly or structural.
+
+---
+
+## Re-validation — 2026-11-30 (catch-up run, 23 weeks of evidence; Q1 + Q2 FY27 results)
+
+Confidence revised **7.5 → 6.9**; trend **Stable**; status **Active**. LT accelerating offsets JNKINDIA breakdown and BEL order-book shrinkage.
+
+### Updated Candidate Stocks
+| Ticker | Company | opportunity_fit_score | Rationale (2026-11-30) |
+|---|---|---|---|
+| LT | Larsen & Toubro | 9.0 | Record Q2 inflow ₹1,47,665cr (+28%, 63% intl); book ₹8.54 lakh cr (+28%); NWC 1.7% of revenue (record low); Q2 OCF ex-FS +170%; margin 8.7% (3rd straight decline) |
+| BEL | Bharat Electronics | 6.5 | Capex >₹1,200cr FY27 maintained (H1 only ₹535cr); NGC ~₹20k cr subsystems; book shrinking |
+| PARAS | Paras Defence | 5.5 | Rising fixed assets; ₹6,200cr OSAT MoU (unfunded) |
+| GABRIEL | Gabriel India | 5.0 | H1 capex ₹667cr incl. ADAS localisation; growth now via promoter-asset acquisitions (re-test) |
+| JNKINDIA | JNK India | 3.0 — **moved to contradicting** | Order book ₹1,961 → ₹1,801 → ₹1,662cr; UAE order cancelled 2026-07-16; FY27 guidance effectively lowered; Q2 revenue +3.2% |
+
+HAL removed from candidate list for this theme (no capex-cycle-specific evidence this period; tracked under defence).
+
+### Why Now (2026-11-30)
+- LT record Q2 FY27 inflow and book — per LT Q2 FY27 Investor Presentation (Oct 2026)
+- LT ultra-mega orders: ADNOC offshore (2026-08-04, 2026-08-17), TenneT 2 GW framework (2026-07-28), Vyoma.AI B300 AI-factory (2026-08-13, 2026-11-23) — per LT order-win filings
+- BEL NGC subsystem orders before Mar-2027 — per BEL Q2 FY27 Call
+- Q3 FY27 results Jan–Feb 2027 — margin stabilisation test
+
+### Risks (2026-11-30)
+- Margin compression universal (Margin Expansion theme Broken): LT 10.4% → 9.0% → 8.7%; PAT supported by other income
+- LT prospects pipeline ~₹15 trn → ~₹10 trn; 3 orders are limited-NTP only (NTPC Lara, Chandrapura, Tashkent)
+- Mid-cap EPC leg broken (JNKINDIA)
+
+### Thesis Breakers (added)
+- LT FY27 inflow growth falls below 10% guide
+- LT core EBITDA margin < 8.5% in Q3 FY27
+
+### Evidence Sources (added)
+| Company | Document Type | Date |
+|---|---|---|
+| LT | Q1 FY27 Results + Presentation | 2026-07 |
+| LT | Q2 FY27 Results + Presentation | 2026-10 |
+| LT | Order-win filings (24) | 2026-07 → 2026-11 |
+| BEL | Q2 FY27 Earnings Call | 2026-10-30 |
+| GABRIEL | Q2 FY27 Results | 2026-11 |
+| PARAS | Q2 FY27 Results; OSAT MoU | 2026-11 / 2026-07-22 |
+| JNKINDIA (contradicting) | Q2 FY27 Call; UAE cancellation | 2026-11-06 / 2026-07-16 |
+
+**Corroboration count (2026-11-30):** 5 companies (4 supporting, 1 contradicting)
