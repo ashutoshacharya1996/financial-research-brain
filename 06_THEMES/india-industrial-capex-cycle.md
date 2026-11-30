@@ -4,11 +4,11 @@
 Developing
 
 ## Confidence Score
-7.5 / 10
-Justification: Six companies across defence, infrastructure, industrials, and auto all showing strong order pipelines, but LT's confirmed Q4 FY26 data (PAT -3% YoY, EBITDA 10.4% compressed vs "stable" prior characterisation) introduces a real execution quality caveat — the order-to-revenue conversion lag and margin compression at the largest capex EPC player prevents a higher score; all five other companies still confirming demand is real and growing.
+7.1 / 10
+Justification: Down from 7.5: the cycle's anchor (LT) delivered a record ₹1,47,665cr Q2 FY27 inflow (+28%) and ₹8.54 lakh cr order book (+28%) with tier_1 numbers, but breadth narrowed — JNKINDIA's order book fell two quarters running and FY27 inflow is ~₹530cr vs ₹1,694cr in FY26, BEL's book shrank, LT's near-term prospects pipeline was cited at ~₹10 trn vs ~₹15 trn a quarter earlier, and 63% of LT's Q2 inflow was international — so the 'India' capex leg is less broad than the headline order numbers suggest.
 
 ## Trend Direction
-Stable
+Stable (LT acceleration offset by JNKINDIA inflection down and narrower domestic breadth)
 
 ## Evidence
 
@@ -29,6 +29,15 @@ Companies mentioning this theme this week:
 | GABRIEL | Investor Presentation (NSE May 27) | 2026-06-22 | Strengthening | High | Total capex plan ₹260-270 crore confirmed: ₹150cr (suspension) + ₹50cr (sunroofs) + ₹60-70cr (fastener plant — entirely new vertical); Genos plant under construction (commercial production Q4 CY26); SK operations already started; aggressive multi-vertical capex signals high management conviction |
 | LT | Analyst Meet | 2026-06-20 | **Negative** | Medium | H1 FY27 explicitly "softer due to execution headwinds"; H2 FY27 recovery dependent on Middle East normalization — external condition outside LT's control; FY27 guidance 10-12% maintained but trajectory now H1 weak/H2 recovery |
 | BEL | Order Win + Investor Meet | 2026-06-19 | Strengthening | High | ₹608 crore Q1 FY27 fresh orders (multi-domain); own capex >₹1,200 crore + R&D ₹2,200 crore FY27 unchanged — BEL capex commitment undisturbed by QRSAM delay |
+| **— Update 2026-11-30 (Q1+Q2 FY27) —** | | | | | |
+| LT | Q2 FY27 Results + Investor Presentation | 2026-10/11 | Acceleration | High | Order inflow ₹1,47,665cr (record, +28%; 63% international); order book ₹8.54 lakh cr (+28%); revenue ₹78,750cr (+16%) |
+| LT | Order filings Jul–Nov | 2026-07 → 2026-11 | Strengthening | High | 24 order filings incl. two ultra-mega (>₹15,000cr) Middle East offshore orders (Aug-4, Aug-17) and TenneT 2 GW offshore-wind framework (Jul-28) |
+| LT | Q2 FY27 Investor Presentation | 2026-10/11 | Weakening | Medium | Near-term prospects pipeline ~₹10 trn vs ~₹15 trn in Q1 deck; orders deferred in Infrastructure & Utilities and Solar; three orders only limited notices to proceed |
+| JNKINDIA | Q2 FY27 Results + Earnings Call | 2026-11-06 | Inflection down | High | Revenue ₹184cr (+3.2% YoY) after +80.6% in Q1; order book ₹1,961cr → ₹1,801cr → ₹1,662cr; FY27 inflow ~₹530cr to Nov-5 |
+| JNKINDIA | Order filings + MOA change | 2026-09/11 | New mention | Medium | Business objects widened to metals, mining, steel, cement EPC, marine/offshore; refinery/petchem pipeline (BPCL Bina) cited; bid pipeline >₹6,000cr (Aug) → ~₹5,000cr ex-wins (Nov) |
+| BEL | Q2 FY27 Earnings Call | 2026-10-30 | Weakening | Medium | H1 capex ₹535cr vs ~₹1,200cr FY27 plan; order book shrinking two quarters |
+| PARAS | OSAT MoU (Madhya Pradesh) | 2026-07-22 | New mention | Low | ₹6,200cr greenfield semiconductor packaging/testing facility MoU — no funding plan or timeline |
+| GABRIEL | Q2 FY27 Investor Presentation | 2026-11 | Mixed | Medium | Own capex ~25% of ₹260–270cr plan after H1; capital redirected to promoter-group acquisitions (HL Mando ₹2,231cr, HL Klemove ~₹935cr) funded by ₹1,000cr NCDs + equity |
 
 ## Supporting Data
 
@@ -42,6 +51,12 @@ Companies mentioning this theme this week:
 - **GABRIEL** — Earnings Update + Analyst Initiation — June 2026: FY26 PAT ₹252cr confirmed; Core ROCE +800bps to 37.7% by FY28; 10-yr cash conversion 81%; WC ~27 days — highest capital efficiency in tracked universe
 - **LT** ⚠️ — Earnings Update — June 2026: Q4 PAT ₹5,326cr (-3% YoY); EBITDA margin 10.4% (compressed); Lakshya 2031: ₹5.8 trillion revenue by FY31 (target); ROE 16–17% (analysts: "underwhelming") — ORDER FLOW STRONG; EXECUTION QUALITY QUESTION LIVE
 - **PARAS** — Exchange Filing — June 2026: Order book ₹928cr confirmed (1.9x revenue) — first disclosed; embedded in BEL supply chain
+
+**Update 2026-11-30 (Q1+Q2 FY27 filings, 2026-06-28 → 2026-11-29):**
+- **LT** — H1 FY27: revenue ₹1,46,692cr (+11%), order inflow ₹2,55,678cr (+22%), net working capital 1.7% of revenue (record low), Q2 OCF ex-financial services ₹128bn (+170%); EBITDA margin 8.8% vs 10.0% (H1)
+- **JNKINDIA** — H1 FY27 revenue ₹370cr (+30.4%) but Q2 flat; H1 OCF ₹2.8cr; cash ₹6.9cr; Crisil A- outlook Negative → Stable, bank limits ₹457cr → ₹604cr
+- **BEL** — NGC corvette contract signed by GRSE/GSL (~2-Nov) with ~₹20,000cr of BEL subsystem orders expected mostly before March 2027
+- **PARAS** — ₹6,200cr OSAT MoU (aspirational); **GABRIEL** — ADAS localisation via HL Klemove, H1 capex ₹667cr (consolidated incl. JV)
 
 ## Beneficiaries
 
@@ -81,8 +96,14 @@ Companies mentioning this theme this week:
 - JNKINDIA margin pressure (15.2% EBITDA) despite strong order book — capacity constraints could compress margins further
 - LT Lakshya 2031 ROE guidance 16–17% described by analysts as "underwhelming" — management ambition may not translate to shareholder returns at scale
 
+**Added 2026-11-30:**
+- **Breadth is narrowing**: of six tracked names, only LT shows accelerating order intake with tier_1 numbers; JNKINDIA and BEL order books both shrank in H1 FY27
+- **LT's record is international-led** (63% of Q2 inflow, 54% of book) — it evidences Middle East / global capex more than a domestic India cycle
+- **LT prospects pipeline cut ~₹15 trn → ~₹10 trn** and Infrastructure/Solar orders deferred — forward domestic visibility weaker
+- **Order-to-profit conversion still poor at LT** — margin down third straight quarter; PAT growth relied on other income (+67%, incl. one-time LTTS gain)
+
 ## Corroboration Count
-6 companies this week | 6 companies cumulative (LT negative signal; 5 positive + 1 mixed)
+5 companies this period (LT, JNKINDIA, BEL, PARAS, GABRIEL — JNKINDIA and BEL contradicting) | 6 cumulative
 
 ## Last Updated
-2026-06-22
+2026-11-30
