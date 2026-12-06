@@ -1,0 +1,16 @@
+{
+  "ticker": "HAL",
+  "company_name": "Hindustan Aeronautics Ltd",
+  "as_of": "2026-12-06",
+  "currency": "INR",
+  "latest_close": 5452.0,
+  "latest_open": 5470.0,
+  "latest_high": 5507.0,
+  "latest_low": 5432.0,
+  "volume": 718275,
+  "fifty_two_week_high": 5508.5,
+  "fifty_two_week_low": 3479.1,
+  "market_cap": 3646161158144,
+  "pe_ratio": 38.030132,
+  "source": "yfinance:HAL.NS"
+}

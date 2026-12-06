@@ -165,3 +165,13 @@ https://www.nseindia.com/companies-listing/corporate-filings-financial-results (
 | Date | Source | Type | Title | Source URL | Local Path | Hash | Collection Status |
 |---|---|---|---|---|---|---|---|
 | 2026-11-24 | NSE | Exchange Filing | Analysts/Institutional Investor Meet/Con. Call Updates | https://nsearchives.nseindia.in/corporate/PARAS_24112026174507_Investormeet27112026.pdf | 02_RAW_DOCUMENTS/PARAS/raw/2026-11-29/Analysts-Institutional-Investor-Meet-Con.-Call-Updates-0b083bf3fe.pdf | 0b083bf3fe9b | downloaded |
+
+## Evidence collected 2026-12-06
+
+| Date | Source | Type | Title | Source URL | Local Path | Hash | Collection Status |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | NSE | Exchange Filing | Shareholders meeting | https://nsearchives.nseindia.in/corporate/PARAS_04122026190537_OutcomePB_Final.pdf | 02_RAW_DOCUMENTS/PARAS/raw/2026-12-06/Shareholders-meeting-f967dabd50.pdf | f967dabd50aa | downloaded |
+| 2026-12-04 | NSE | Exchange Filing | Press Release (Revised) | https://nsearchives.nseindia.in/corporate/PARAS_04122026154902_Revised_Press_Release.pdf | 02_RAW_DOCUMENTS/PARAS/raw/2026-12-06/Press-Release-Revised-0b78f54997.pdf | 0b78f549977d | downloaded |
+| 2026-12-03 | NSE | Exchange Filing | Press Release | https://nsearchives.nseindia.in/corporate/PARAS_03122026173834_Press_Release_Airbus.pdf | 02_RAW_DOCUMENTS/PARAS/raw/2026-12-06/Press-Release-1f781083a9.pdf | 1f781083a9f6 | downloaded |
+| 2026-12-03 | NSE | Exchange Filing | General Updates | https://nsearchives.nseindia.in/corporate/PARAS_03122026165450_Reg30AirbusTeamingAgreement.pdf | 02_RAW_DOCUMENTS/PARAS/raw/2026-12-06/General-Updates-0fdadfad69.pdf | 0fdadfad695f | downloaded |
+| 2026-12-03 | NSE | Exchange Filing | Diversification/Disinvestment | https://nsearchives.nseindia.in/corporate/PARAS_03122026121149_IntimationaboutKrasnyRegulation30CC.pdf | 02_RAW_DOCUMENTS/PARAS/raw/2026-12-06/Diversification-Disinvestment-3aec4f57fe.pdf | 3aec4f57fea9 | downloaded |

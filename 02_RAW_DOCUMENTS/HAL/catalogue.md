@@ -156,3 +156,11 @@ https://www.nseindia.com/companies-listing/corporate-filings-financial-results (
 | 2026-10-02 | NSE | Exchange Filing | Agreements | https://nsearchives.nseindia.in/corporate/HAL_02102026194550_AgreementSigned_02102026.pdf |  |  | metadata_only |
 | 2026-09-28 | NSE | Exchange Filing | Trading Window | https://nsearchives.nseindia.in/corporate/HAL_28092026150918_TradingWindowClosure_26092026.pdf |  |  | metadata_only |
 | 2026-09-28 | NSE | Exchange Filing | Change in Management | https://nsearchives.nseindia.in/corporate/HAL_28092026145433_ChangeInMngt_28092026.pdf |  |  | metadata_only |
+
+## Evidence collected 2026-12-06
+
+| Date | Source | Type | Title | Source URL | Local Path | Hash | Collection Status |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | NSE | Exchange Filing | Change in Management | https://nsearchives.nseindia.in/corporate/HAL_04122026172142_changeinmngt_04122026.pdf | 02_RAW_DOCUMENTS/HAL/raw/2026-12-06/Change-in-Management-664120688f.pdf | 664120688ffb | downloaded |
+| 2026-12-01 | NSE | Exchange Filing | General Updates | https://nsearchives.nseindia.in/corporate/HAL_01122026132928_ChangeInMngt_01122026.pdf | 02_RAW_DOCUMENTS/HAL/raw/2026-12-06/General-Updates-e2167294e7.pdf | e2167294e763 | downloaded |
+| 2026-11-30 | NSE | Exchange Filing | Change in Director(s) | https://nsearchives.nseindia.in/corporate/HAL_30112026153745_ChangeInMngt_30112026.pdf | 02_RAW_DOCUMENTS/HAL/raw/2026-12-06/Change-in-Director-s-49055af43f.pdf | 49055af43fe2 | downloaded |

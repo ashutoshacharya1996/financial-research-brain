@@ -224,3 +224,9 @@ https://www.nseindia.com/companies-listing/corporate-filings-financial-results (
 | Date | Source | Type | Title | Source URL | Local Path | Hash | Collection Status |
 |---|---|---|---|---|---|---|---|
 | 2026-11-23 | NSE | Exchange Filing | Analysts/Institutional Investor Meet/Con. Call Updates | https://nsearchives.nseindia.in/corporate/GABRIEL_23112026170013_SE_Intimation_signed.pdf | 02_RAW_DOCUMENTS/GABRIEL/raw/2026-11-29/Analysts-Institutional-Investor-Meet-Con.-Call-Updates-6deff92f69.pdf | 6deff92f696d | downloaded |
+
+## Evidence collected 2026-12-06
+
+| Date | Source | Type | Title | Source URL | Local Path | Hash | Collection Status |
+|---|---|---|---|---|---|---|---|
+| 2026-11-29 | NSE | Exchange Filing | General Updates | https://nsearchives.nseindia.in/corporate/GABRIEL_29112026185301_SE_Intimation_RTA_signed.pdf | 02_RAW_DOCUMENTS/GABRIEL/raw/2026-12-06/General-Updates-982b913619.pdf | 982b91361955 | downloaded |

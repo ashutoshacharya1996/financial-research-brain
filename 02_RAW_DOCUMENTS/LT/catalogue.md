@@ -295,3 +295,11 @@ https://www.nseindia.com/companies-listing/corporate-filings-financial-results (
 | 2026-11-25 | NSE | Exchange Filing | Bagging/Receiving of orders/contracts | https://nsearchives.nseindia.in/corporate/PAM_25112026112131_PressRelease25112026.pdf | 02_RAW_DOCUMENTS/LT/raw/2026-11-29/Bagging-Receiving-of-orders-contracts-849d963364.pdf | 849d96336413 | downloaded |
 | 2026-11-24 | NSE | Exchange Filing | Analysts/Institutional Investor Meet/Con. Call Updates | https://nsearchives.nseindia.in/corporate/PAM_24112026173302_Intimation24112026.pdf | 02_RAW_DOCUMENTS/LT/raw/2026-11-29/Analysts-Institutional-Investor-Meet-Con.-Call-Updates-bb7f5f0e8a.pdf | bb7f5f0e8a37 | downloaded |
 | 2026-11-23 | NSE | Exchange Filing | Bagging/Receiving of orders/contracts | https://nsearchives.nseindia.in/corporate/PAM_23112026093338_PressRelease23112026.pdf | 02_RAW_DOCUMENTS/LT/raw/2026-11-29/Bagging-Receiving-of-orders-contracts-929cf9c7b1.pdf | 929cf9c7b1b3 | downloaded |
+
+## Evidence collected 2026-12-06
+
+| Date | Source | Type | Title | Source URL | Local Path | Hash | Collection Status |
+|---|---|---|---|---|---|---|---|
+| 2026-12-02 | NSE | Exchange Filing | Analysts/Institutional Investor Meet/Con. Call Updates | https://nsearchives.nseindia.in/corporate/PAM_02122026214319_Intimation02122026-1.pdf | 02_RAW_DOCUMENTS/LT/raw/2026-12-06/Analysts-Institutional-Investor-Meet-Con.-Call-Updates-047129bc0f.pdf | 047129bc0f36 | downloaded |
+| 2026-12-02 | NSE | Exchange Filing | Bagging/Receiving of orders/contracts | https://nsearchives.nseindia.in/corporate/PAM_02122026112330_PressRelease02122026-1.pdf | 02_RAW_DOCUMENTS/LT/raw/2026-12-06/Bagging-Receiving-of-orders-contracts-32a50ff07e.pdf | 32a50ff07e57 | downloaded |
+| 2026-12-01 | NSE | Exchange Filing | Bagging/Receiving of orders/contracts | https://nsearchives.nseindia.in/corporate/PAM_01122026104052_PressRelease01122026.pdf | 02_RAW_DOCUMENTS/LT/raw/2026-12-06/Bagging-Receiving-of-orders-contracts-e3691f4daf.pdf | e3691f4daf34 | downloaded |
