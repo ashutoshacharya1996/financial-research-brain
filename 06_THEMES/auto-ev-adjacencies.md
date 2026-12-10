@@ -1,14 +1,14 @@
 # Theme: Auto Component Makers Pivoting into EV Adjacencies
 
 ## Status
-Emerging
+Declining (2026-11-30; was Emerging) — corroboration fell to 1 company with concrete evidence and the core sunroof-JV proof-point reversed
 
 ## Confidence Score
-7.0 / 10
-Justification: This run unlocks the first concrete operational numbers on Gabriel's EV pivot — EV two-wheelers +30% YoY confirmed, Inalfa Gabriel sunroof JV delivering FY26 revenue ₹434 crore at 15.1% EBITDA margin (above management's own 12–14% target), ~170,000 sunroofs sold, Mahindra and Mobis confirmed as new OEM customers, Genos plant construction underway (commercial production Q4 CY26), and solar dampers and lubricants JVs both active; GABRIEL has crossed from "strategic intent with capex committed" to "operational business delivering above-guidance margins"; the cap to 7.0 is that JNKINDIA's green hydrogen signal remains unconfirmed, Mahindra/Mobis order values are undisclosed, and Q4 FY26 saw a ramp-up issue in the sunroof JV suggesting execution is not fully smooth.
+4.8 / 10
+Justification: Down from 7.0: the June upgrade rested on the Inalfa Gabriel sunroof JV beating guidance, and that leg reversed (H1 FY27 JV revenue −12.7%, PAT ~−71% YoY; stake step-up to 65% pending PN3 approval); Gabriel's e-2W share rising 57% → 61% and the HL Klemove ADAS stake keep the EV-adjacency thesis alive, but JNKINDIA's green-hydrogen leg slipped ('about two years') and no second company provides concrete EV evidence, so the theme falls below the screener's 5.0 bar.
 
 ## Trend Direction
-Accelerating
+Weakening
 
 ## Evidence
 
@@ -19,6 +19,12 @@ Companies mentioning this theme this week:
 | JNKINDIA | Q4 FY26 Earnings Call | 2026-05-21 | New mention | Low | Green hydrogen orders mentioned as emerging segment; no order value or timeline given |
 | GABRIEL | Analyst Initiation + Earnings Update | 2026-06-21 | Strengthening | High | FY26 PAT ₹252cr confirmed; Core ROCE +800bps to 37.7% by FY28; 10-yr NOCF/EBITDA 81%; net cash balance sheet; WC 27 days — quality of the EV pivot execution vehicle is now higher than previously evidenced |
 | GABRIEL | Investor Presentation (NSE May 27) | 2026-06-22 | Strengthening | High | EV two-wheelers +30% YoY (first concrete number); Inalfa Gabriel sunroof JV: FY26 revenue ₹434 crore, EBITDA ₹65.4 crore, margin 15.1% (above management's 12-14% guidance); ~170,000 sunroofs sold FY26; Mahindra and Mobis confirmed as new OEM customers; Genos plant construction underway (commercial production Q4 CY26); solar dampers JV active; lubricants JV active; total capex plan ₹260-270 crore confirmed |
+| **— Update 2026-11-30 (Q1+Q2 FY27) —** | | | | | |
+| GABRIEL | Q2 FY27 Investor Presentation | 2026-11 | Strengthening | High | e-2W market share 57% (Q1) → 61% (H1); Sierra EV order start; e-bike forks; solar dampers |
+| GABRIEL | Q2 FY27 Investor Presentation | 2026-11 | Inflection down | High | Inalfa Gabriel sunroof JV H1 revenue −12.7%; PAT "YoY= -71.1%"; stake to 65% "subject to PN3 approvals" |
+| GABRIEL | HL Klemove stake (ADAS) | 2026-07-21 / 2026-08-25 | New mention | Medium | 29.99% of HL Klemove India (ADAS / automotive electronics) for USD 98.44 Mn cash |
+| JNKINDIA | Q1/Q2 FY27 Earnings Calls | 2026-08/11 | Weakening | Medium | JNK Chemdist (green hydrogen) operating loss ~₹3.6cr in Q1; ramp now "about two years" |
+| LT | Q2 FY27 filings | 2026-10/11 | New mention | Low | SiC chips for EVs (L&T Semiconductor) — aspirational, no revenue |
 
 ## Supporting Data
 
@@ -26,6 +32,9 @@ Companies mentioning this theme this week:
 - **JNKINDIA** — Q4 FY26 Earnings Call — May 21, 2026: Green hydrogen orders described as "emerging" segment — no specific order size or customer named; noted as directional signal only
 - **GABRIEL** — Earnings Update — June 2026: FY26 consolidated PAT ₹252.2cr confirmed; Core ROCE +800bps to 37.7% by FY28; 10-yr NOCF/EBITDA ratio 81%; net cash; WC ~27 days — strongest balance sheet quality signal in auto components peer group
 - **GABRIEL** — Investor Presentation (NSE May 27, extracted June 22): Inalfa Gabriel Sunroof Systems JV — FY26 revenue ₹434 crore, EBITDA ₹65.4 crore (15.1% margin — above management's 12-14% guidance); Q4 FY26 revenue ₹99 crore (14.6% margin); volumes ~170,000 units FY26; EV two-wheelers +30% YoY; new OEM customers Mahindra and Mobis; Genos plant online Q4 CY26; SK operations started; fastener plant capex ₹60-70 crore committed; solar dampers and lubricants JVs active; total capex ₹260-270 crore
+
+**Update 2026-11-30 (Q1+Q2 FY27 filings, 2026-06-28 → 2026-11-29):**
+- **GABRIEL** — consolidated EBITDA margin 8.7–8.8% in Q1/Q2 FY27 vs 9.6–9.9% a year ago; Forvia seating JV (Gabriel 50% minus 1 share, Forvia control); Genos plant (due Q4 CY26) — no update in filings
 
 ## Beneficiaries
 
@@ -62,8 +71,13 @@ None yet — first tracking run.
 - JNK India's green hydrogen signal is very early — no orders confirmed; "mentioned" ≠ "ordered"
 - EV penetration in India remains below 5% of total new vehicle sales — domestic EV transition is slower than management narratives suggest
 
+**Added 2026-11-30:**
+- **Core evidence reversed**: sunroof JV — the June proof-point — is now shrinking with sharply lower profit
+- **Single-company theme**: no second tracked company provides concrete EV-adjacency numbers this period; per Theme Agent Rule 1 this is a company signal, not a theme
+- **Gabriel's EV pivot is being executed via promoter-group acquisitions** funded by debt + 7.5% dilution, not organic margin-accretive growth
+
 ## Corroboration Count
-2 companies this week | 2 companies cumulative
+1 company with concrete evidence this period (GABRIEL; JNKINDIA, LT minor/weakening) | 2 cumulative
 
 ## Last Updated
-2026-06-22
+2026-11-30

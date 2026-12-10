@@ -5,11 +5,11 @@
 - **opportunity_id:** defence-electronics-aerospace-2026-Q4
 - **theme_name:** Indian Defence Electronics & Aerospace Supply Chain
 - **theme_status:** Developing
-- **confidence_score:** 9.0
-- **trend_direction:** Accelerating
+- **confidence_score:** 6.8 (was 9.2 on 2026-06-22 addendum)
+- **trend_direction:** Weakening
 - **date_identified:** 2026-06-20
-- **last_validated:** 2026-06-22
-- **status:** Active
+- **last_validated:** 2026-11-30
+- **status:** Monitoring (re-validation flagged per Screener Rule 6)
 
 ---
 
@@ -82,3 +82,60 @@
 - **LCA Tejas Mark-1A prior delivery slip:** HAL had originally targeted LCA Mark-1A deliveries in FY26; this slipped to Aug/Sep 2026. Management's Aug/Sep 2026 target is the second iteration — HAL's track record of delivery commitments on LCA is not clean. Revenue recognition for this programme is contingent on physical delivery of aircraft. Source: Earnings Update — HAL — 2026-06-21.
 - **LT H1 FY27 explicitly soft — forward deterioration:** LT management characterised H1 FY27 as "softer due to execution headwinds" with H2 recovery conditional on Middle East normalisation. This extends the execution quality concern (Q4 FY26 PAT -3%) forward in time; it is no longer a one-quarter rear-view risk. Source: Analyst Meet — LT — 2026-06-20.
 - **10-way competition limits MALE UAV win probability:** With 10 qualified bidders and a split-order (L1 + L2 winning ~₹15,000cr each), the expected value for any individual company is materially lower than the ₹30,000cr headline. One winning and one losing is the base case across LT and HAL. Source: MALE UAV Tender Event — 2026-06-16.
+
+---
+
+## Re-validation — 2026-11-30 (catch-up run, 23 weeks of evidence; Q1 + Q2 FY27 results)
+
+**Rule 6 trigger:** linked theme trend changed Accelerating → Weakening (theme confidence 9.2 → 7.4). Opportunity confidence revised **9.2 → 6.8**; status **Active → Monitoring**; stage: Validation. Thresholds still met (corroboration 4; ≥2 catalysts; risks articulated).
+
+### June claims re-tested
+| June 22 claim | Outcome by 2026-11-30 | Source |
+|---|---|---|
+| QRSAM signing July 2026 | **Missed 3rd time** — "maximum by September" (Jul call) → "next CCS" (Oct call); BEL share now ~₹30,000cr | BEL Q1/Q2 FY27 Earnings Calls — 2026-07-27 / 2026-10-30 |
+| BEL order book lifts ~40% | **Book shrank** ₹73,882 → ₹72,258 (1-Jul) → ₹68,717cr (1-Oct); H1 inflow ₹7,334cr vs ₹55,000cr guide | BEL Q2 FY27 Results |
+| BEL pipeline: QRSAM + P-75I + AMCA + data centres | P-75I "may slip to next year"; AMCA bid submitted (with L&T); data centre dropped; **NGC ~₹20,000cr subsystems (new)** | BEL Q2 FY27 Call |
+| LCA Mk1A deliveries Aug/Sep 2026 | **Unconfirmed** — no filing/press release | HAL filings Jul–Nov 2026 |
+| HAL FY27 10-12% revenue | **Ahead** — H1 +14.7%; but Q1 margin ~27.7% vs 30-31% guide | HAL Q1/Q2 FY27 Results |
+| PARAS 30-40% FY27 growth | **On track (top end)** — H1 +40%; Q2 PAT +57%; but Defence Engineering segment result −59% | PARAS Q2 FY27 Results |
+| MALE UAV award | Pending — no award filed | — |
+
+### Updated Candidate Stocks
+| Ticker | Company | opportunity_fit_score | Rationale (2026-11-30) |
+|---|---|---|---|
+| BEL | Bharat Electronics | 7.5 (was 9+) | Execution strong (rev +26% H1, OCF +₹1,469cr, Q2 margin ~28%) but intake stalled; NGC ~₹20k cr + QRSAM are the two order catalysts |
+| PARAS | Paras Defence | 7.0 | Growth delivered at top of guide; governance overlay (RPT rejected; ₹6,200cr unfunded OSAT MoU); Defence Engg segment profit −59% |
+| HAL | Hindustan Aeronautics | 6.5 | Revenue ahead of guide; margins below; no order filings; board/committee non-compliance; sales at 2024-25 prices pending PPRC |
+| LT | Larsen & Toubro | 4.5 | Defence minor (mine-countermeasure partnership); MALE UAV pending |
+
+### Why Now (2026-11-30)
+- QRSAM at "next CCS" (~₹30,000cr to BEL) — per BEL Q2 FY27 Call 2026-10-30
+- NGC subsystem orders ~₹20,000cr mostly before Mar-2027 — per BEL Q2 FY27 Call; NGC contracts signed by GRSE/GSL ~2026-11-02
+- PARAS Anti-Drone RPT postal ballot closes 2026-12-04
+- Q3 FY27 results Jan–Feb 2027
+
+### Thesis Breakers (added)
+- BEL FY27 inflow < ₹25,000cr (the ex-QRSAM floor) by Q4 FY27
+- HAL margin below 27% for FY27 with no PPRC price revision
+- PARAS RPT rejected again or OSAT funded via large dilution
+
+### Contradictory Evidence (2026-11-30)
+- Order-intake stall at BEL and HAL vs record execution — production growth is consuming the backlog faster than it is replenished
+- Margin compression at HAL, BEL (Q1), PARAS Defence Engg — Margin Expansion theme Broken
+- Governance overlay: HAL & BEL board-composition non-compliance; PARAS RPT rejection
+- Prices: BEL −4.6%, PARAS −5.5% since June; HAL +12.4% despite margin miss
+
+### Evidence Sources (added)
+| Company | Document Type | Date |
+|---|---|---|
+| BEL | Q1 FY27 Results + Earnings Call | 2026-07-27 |
+| BEL | Q2 FY27 Results + Earnings Call | 2026-10-30 |
+| BEL | Order-win filings (₹6,410cr aggregate) | 2026-07-13 → 2026-11-13 |
+| HAL | Q1 FY27 Results | 2026-08-12 |
+| HAL | Q2 FY27 Results | 2026-11-12 |
+| HAL | DAC AoN — ALH | 2026-09-07 |
+| PARAS | Q1 / Q2 FY27 Results | Aug / Nov 2026 |
+| PARAS | AGM voting results (RPT rejected) | 2026-09-11 |
+| PARAS | ICRA upgrade to A (Stable) | 2026-09-30 |
+
+**Corroboration count (2026-11-30):** 4 companies (BEL, HAL, PARAS, LT-minor)
