@@ -1,0 +1,16 @@
+{
+  "ticker": "GABRIEL",
+  "company_name": "Gabriel India Ltd",
+  "as_of": "2026-12-13",
+  "currency": "INR",
+  "latest_close": 1460.9,
+  "latest_open": 1462.1,
+  "latest_high": 1477.4,
+  "latest_low": 1432.2,
+  "volume": 320563,
+  "fifty_two_week_high": 1690.0,
+  "fifty_two_week_low": 795.7,
+  "market_cap": 279958454272,
+  "pe_ratio": 68.65131,
+  "source": "yfinance:GABRIEL.NS"
+}

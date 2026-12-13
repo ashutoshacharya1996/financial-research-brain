@@ -303,3 +303,11 @@ https://www.nseindia.com/companies-listing/corporate-filings-financial-results (
 | 2026-12-02 | NSE | Exchange Filing | Analysts/Institutional Investor Meet/Con. Call Updates | https://nsearchives.nseindia.in/corporate/PAM_02122026214319_Intimation02122026-1.pdf | 02_RAW_DOCUMENTS/LT/raw/2026-12-06/Analysts-Institutional-Investor-Meet-Con.-Call-Updates-047129bc0f.pdf | 047129bc0f36 | downloaded |
 | 2026-12-02 | NSE | Exchange Filing | Bagging/Receiving of orders/contracts | https://nsearchives.nseindia.in/corporate/PAM_02122026112330_PressRelease02122026-1.pdf | 02_RAW_DOCUMENTS/LT/raw/2026-12-06/Bagging-Receiving-of-orders-contracts-32a50ff07e.pdf | 32a50ff07e57 | downloaded |
 | 2026-12-01 | NSE | Exchange Filing | Bagging/Receiving of orders/contracts | https://nsearchives.nseindia.in/corporate/PAM_01122026104052_PressRelease01122026.pdf | 02_RAW_DOCUMENTS/LT/raw/2026-12-06/Bagging-Receiving-of-orders-contracts-e3691f4daf.pdf | e3691f4daf34 | downloaded |
+
+## Evidence collected 2026-12-13
+
+| Date | Source | Type | Title | Source URL | Local Path | Hash | Collection Status |
+|---|---|---|---|---|---|---|---|
+| 2026-12-09 | NSE | Exchange Filing | Scheme of Arrangement | https://nsearchives.nseindia.in/corporate/AB_09122026184434_LT_SE_Intimation_PDLMerger1stMotionOrder_091226.pdf | 02_RAW_DOCUMENTS/LT/raw/2026-12-13/Scheme-of-Arrangement-c1d52a008b.pdf | c1d52a008bcc | downloaded |
+| 2026-12-08 | NSE | Exchange Filing | General Updates | https://nsearchives.nseindia.in/corporate/AB_08122026132917_SE_JV_Torrent_08122026.pdf | 02_RAW_DOCUMENTS/LT/raw/2026-12-13/General-Updates-75391ee502.pdf | 75391ee5022f | downloaded |
+| 2026-12-08 | NSE | Exchange Filing | Bagging/Receiving of orders/contracts | https://nsearchives.nseindia.in/corporate/AB_08122026094112_SE_PressRelease_08122026.pdf | 02_RAW_DOCUMENTS/LT/raw/2026-12-13/Bagging-Receiving-of-orders-contracts-65c8c87294.pdf | 65c8c872945e | downloaded |

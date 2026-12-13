@@ -189,3 +189,9 @@ https://www.nseindia.com/companies-listing/corporate-filings-financial-results (
 | 2026-09-30 | NSE | Exchange Filing | General Updates | https://nsearchives.nseindia.in/corporate/BEL_30092026164929_Lettersigned.pdf |  |  | metadata_only |
 | 2026-09-28 | NSE | Exchange Filing | Trading Window | https://nsearchives.nseindia.in/corporate/BEL_28092026102208_LetterSigned.pdf |  |  | metadata_only |
 | 2026-09-17 | NSE | Exchange Filing | Bagging/Receiving of orders/contracts | https://nsearchives.nseindia.in/corporate/BEL_17092026164308_Lettersigned.pdf |  |  | metadata_only |
+
+## Evidence collected 2026-12-13
+
+| Date | Source | Type | Title | Source URL | Local Path | Hash | Collection Status |
+|---|---|---|---|---|---|---|---|
+| 2026-12-10 | NSE | Exchange Filing | Bagging/Receiving of orders/contracts | https://nsearchives.nseindia.in/corporate/BEL_10122026151429_Lettersigned.pdf | 02_RAW_DOCUMENTS/BEL/raw/2026-12-13/Bagging-Receiving-of-orders-contracts-6042e02333.pdf | 6042e023335e | downloaded |

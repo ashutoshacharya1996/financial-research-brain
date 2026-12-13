@@ -1,0 +1,16 @@
+{
+  "ticker": "BEL",
+  "company_name": "Bharat Electronics Ltd",
+  "as_of": "2026-12-13",
+  "currency": "INR",
+  "latest_close": 421.0,
+  "latest_open": 417.45,
+  "latest_high": 421.9,
+  "latest_low": 416.6,
+  "volume": 8425618,
+  "fifty_two_week_high": 473.45,
+  "fifty_two_week_low": 354.55,
+  "market_cap": 3077416943616,
+  "pe_ratio": 48.114285,
+  "source": "yfinance:BEL.NS"
+}
